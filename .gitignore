@@ -1,0 +1,4 @@
+# MATLAB auto-save files
+*.asv
+.DS_Store
+Thumbs.db
