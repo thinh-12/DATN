@@ -2,3 +2,5 @@
 *.asv
 .DS_Store
 Thumbs.db
+PLOT/
+
